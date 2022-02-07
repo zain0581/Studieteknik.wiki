@@ -5,5 +5,5 @@
 ### Mark Down  [Tutorial](https://www.markdowntutorial.com/)
 
 ### Notatter 
-Jeg har 2 linket under StudieTeknik
+Jeg har 2 links under StudieTeknik
 
