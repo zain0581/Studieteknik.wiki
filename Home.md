@@ -1,6 +1,6 @@
 #  Studieteknik
 
-### Målpind https://github.com/zain0581/Studieteknik.wiki.git
+### Målpind 
 
 ### Mark Down  [Tutorial](https://www.markdowntutorial.com/)
 
