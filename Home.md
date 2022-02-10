@@ -8,5 +8,5 @@
 [User Case](https://drive.google.com/file/d/1MLcP4b7PW7Cx-zVkmCLuaryjfCEKTw89/view?usp=sharing)
 
 ### Notatter 
-Jeg har 2 links under StudieTeknik
+Dag 1+2 Læa
 
