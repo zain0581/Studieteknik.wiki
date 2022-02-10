@@ -7,6 +7,8 @@
 ### Øvelse 1 [UML_ Billede](https://drive.google.com/file/d/1ZNfHuUQOZx_T02XYJTxGuAchz3eg-yZL/view?usp=sharing) 
 [User Case](https://drive.google.com/file/d/1MLcP4b7PW7Cx-zVkmCLuaryjfCEKTw89/view?usp=sharing)
 
+### Øvelse 2 
+
 ### Notatter 
 Dag 1+2 Læa
 
