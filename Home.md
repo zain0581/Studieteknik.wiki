@@ -8,6 +8,7 @@
 [User Case](https://drive.google.com/file/d/1MLcP4b7PW7Cx-zVkmCLuaryjfCEKTw89/view?usp=sharing)
 
 ### Øvelse 2 [WireFrame](https://drive.google.com/file/d/1H28QIPfyiCravS60cnhvFz41s3I13QkR/view?usp=sharing)
+[Prototype] (https://drive.google.com/file/d/1qIVhXJvL3OvfNZlNYTRuJcxUinfcA_VI/view?usp=sharing)
 
 ### Notatter 
 Dag 1+2 Læa
