@@ -14,6 +14,8 @@
 Dag 1+2 Læsning af Step 1 og 2                                                                                                                                                          
 
 Dag 3 Fremlæggelse af Kapitaler
+
 Dag 4 Teori + Øvelse 1 
+
 Dag 5 Øvelse 2 + Bedømmelse   
 
