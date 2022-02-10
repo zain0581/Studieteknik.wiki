@@ -4,7 +4,9 @@
 
 ### Mark Down  [Tutorial](https://www.markdowntutorial.com/)
 
+### Øvelse 1
+[UML_ Billede](https://drive.google.com/file/d/1ZNfHuUQOZx_T02XYJTxGuAchz3eg-yZL/view?usp=sharing)
+
 ### Notatter 
 Jeg har 2 links under StudieTeknik
-### Øvelse 1
-https://drive.google.com/file/d/1ZNfHuUQOZx_T02XYJTxGuAchz3eg-yZL/view?usp=sharing
+
