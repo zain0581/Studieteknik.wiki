@@ -17,5 +17,5 @@ Dag 3 Fremlæggelse af Kapitaler
 
 Dag 4 Teori + Øvelse 1 
 
-Dag 5 Øvelse 2 + Bedømmelse   
+**Dag 5** Øvelse 2 + Bedømmelse   
 
